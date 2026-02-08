@@ -1,0 +1,34 @@
+{
+  "$schema": "cifp.schema.json",
+
+  "alumne": [
+    {
+      "id": 1,
+      "nom": "Toni",
+      "llinatges": "Martí",
+      "data_matricula": "2024-09-10",
+      "curs": "SMX"
+    }
+  ],
+
+  "professor": [
+    {
+      "id": 10,
+      "nom": "Laura",
+      "llinatges": "Vidal",
+      "data_incorporacio": "2020-01-01",
+      "departament": "Informàtica",
+
+      "assignatura": [
+        {
+          "id_assignatura": 200,
+          "nom_assignatura": {
+            "nom": "Bases de dades",
+            "cicle": "DAM"
+          },
+          "data_inici": "2024-09-15"
+        }
+      ]
+    }
+  ]
+}

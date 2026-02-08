@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cifp SYSTEM "cifp.dtd">
+<cifp>
+
+  <alumne id="1">
+    <nom>Joan</nom>
+    <llinatges>Pons Serra</llinatges>
+    <data_matricula>2024-09-10</data_matricula>
+    <curs>DAM</curs>
+  </alumne>
+
+  <professor id="10">
+    <nom>Maria</nom>
+    <llinatges>Gomez</llinatges>
+    <data_incorporacio>2019-01-15</data_incorporacio>
+    <departament>Informàtica</departament>
+
+    <assignatura id_assignatura="100">
+      <nom_assignatura cicle="DAM">Programació</nom_assignatura>
+      <data_inici>2024-09-15</data_inici>
+    </assignatura>
+
+  </professor>
+
+</cifp>
